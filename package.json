@@ -1,9 +1,8 @@
 {
-  "name": "divinespin",
+  "name": "spin-wheel",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://smartgi.github.io/spin-wheel",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -12,7 +11,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.89.0",
